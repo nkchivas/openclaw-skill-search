@@ -1,0 +1,13 @@
+{
+  "name": "search",
+  "version": "1.0.0",
+  "description": "OpenClaw skill: search",
+  "author": "OpenClaw Assistant",
+  "license": "MIT",
+  "created": "2026-02-23T11:40:13.049439",
+  "category": "skills",
+  "files": [
+    "SKILL.md",
+    "scripts/search.sh"
+  ]
+}
